@@ -78,3 +78,6 @@ build/
 logs/
 *.log
 
+# Claude Code session data
+.claude/
+
